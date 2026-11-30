@@ -60,5 +60,6 @@ jobs:
 
       - uses: actions/upload-artifact@v6
         with:
+          retention-days: 1
           name: nuget-packages
           path: bin/Release/*.nupkg
